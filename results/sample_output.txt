@@ -1,0 +1,9 @@
+Example cases covered by the demo:
+- Normal light-load operation
+- Normal higher-load operation
+- Possible imbalance (high vibration)
+- High current / possible overload
+- High casing temperature
+- Combined unusual readings
+
+Exact anomaly scores depend on the installed scikit-learn version. Data is synthetic.
