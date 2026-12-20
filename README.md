@@ -45,3 +45,11 @@ Sensor readings -> feature scaling -> Isolation Forest -> anomaly score -> thres
 3. Add vibration features such as peak, crest factor and FFT bands.
 4. Benchmark latency and memory on an ESP32-S3 or STM32 target.
 5. Evaluate a microcontroller-compatible inference runtime.
+
+## Additional project: Smart Refrigerator Food Spoilage Monitor
+
+An experimental SGP41-based project exploring whether VOC/NOx gas-pattern changes, combined with temperature and humidity, can provide an indication that stored food should be inspected. This is a research prototype concept, not a validated food-safety detector.
+
+- [Project overview and development roadmap](projects/smart-fridge-spoilage-monitor/README.md)
+- [Firmware bring-up plan](projects/smart-fridge-spoilage-monitor/firmware/README.md)
+- [Dataset collection protocol](projects/smart-fridge-spoilage-monitor/data/README.md)
